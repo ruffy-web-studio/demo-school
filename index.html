@@ -1,167 +1,502 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bright Future Academy — Playgroup to Matric | Demo Website</title>
-<meta name="description" content="Bright Future Academy — Playgroup to Matric. Admissions open: explore classes, meet the faculty, read the notice board and apply online. Fees are confirmed on enquiry.">
+<meta name="description" content="Bright Future Academy — Playgroup to Matric in Karachi. Admissions open: explore classes by age, check fees, find your bus route and apply online. Demo website by Ruffy Web Studio.">
 <meta property="og:title" content="Bright Future Academy — Playgroup to Matric | Demo Website by Ruffy Web Studio">
 <meta property="og:description" content="Admissions open 2026–27 at Bright Future Academy. Small classes, caring teachers, sports, transport and matric preparation. Demo website by Ruffy Web Studio.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://picsum.photos/seed/brightfuture-1/1200/630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80">
 <meta property="og:url" content="https://ruffy-web-studio.github.io/ruffy-web-studio-website/demo-school/">
 <meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;background:#f7f5ef;color:#14213d;line-height:1.6}
+:root{--blue:#2563eb;--blue-d:#1e3a8a;--sky:#dbeafe;--yellow:#fbbf24;--orange:#f97316;--ink:#1e293b;--mut:#5a6a85;--line:#dbe4f0;--green:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,sans-serif;background:#f8fbff;color:var(--ink);line-height:1.6}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.banner{background:#f4b400;color:#14213d;text-align:center;padding:10px;font-weight:800;letter-spacing:.14em}
-header{position:sticky;top:0;z-index:50;background:#14213d;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw}
-.logo{font-family:"Libre Baskerville",serif;font-size:1.35rem}.logo span{color:#f4b400}
-nav a{margin-left:18px;font-weight:600;font-size:.9rem}.wa{background:#25d366;color:#062b16;padding:10px 16px;border-radius:999px;font-weight:800}
-.hero{display:grid;grid-template-columns:1fr 1fr;min-height:78vh}
-.hero-txt{padding:8vw 5vw;display:flex;flex-direction:column;justify-content:center;animation:rise .8s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-h1{font-family:"Libre Baskerville",serif;font-size:clamp(2.3rem,5vw,3.8rem);line-height:1.1}
-h1 span{color:#b8860b}h2{font-family:"Libre Baskerville",serif;font-size:clamp(1.7rem,3.5vw,2.4rem)}
-.hero img{width:100%;height:100%;object-fit:cover}
-.btn{display:inline-block;background:#14213d;color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;margin-top:16px;transition:.3s}.btn:hover{background:#b8860b;transform:translateY(-2px)}
-.btn.gold{background:#f4b400;color:#14213d}
-section{padding:64px 5vw}.wrap{max-width:1120px;margin:auto}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:26px}
-.stats div{background:#fff;border:2px solid #e6dfc8;border-radius:16px;padding:20px;text-align:center}
-.stats b{font-size:2rem;font-family:"Libre Baskerville",serif;color:#b8860b}
-.split{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:28px}
-.notice{background:#fff8d6;border:2px dashed #b8860b;border-radius:18px;padding:26px}
-.notice h3{font-family:"Libre Baskerville",serif;margin-bottom:12px}
-.notice li{padding:10px 0;border-bottom:1px solid #e6dfc8;list-style:none}
-.notice li b{color:#b8860b}
-.events div{background:#14213d;color:#fff;border-radius:16px;padding:20px;margin-bottom:14px;transition:.3s}
-.events div:hover{transform:translateX(6px)}
+h1,h2,h3{font-family:"Baloo 2",cursive;line-height:1.12}
+.demo-bar{background:var(--blue-d);color:#bfdbfe;text-align:center;padding:9px 12px;font-size:.8rem;font-weight:800;letter-spacing:.18em}
+.demo-bar b{color:#fff}
+.banner{background:var(--yellow);color:#1e293b;text-align:center;padding:10px;font-weight:800;letter-spacing:.12em}
+header{position:sticky;top:0;z-index:60;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:3px solid var(--yellow)}
+.logo{font-family:"Baloo 2";font-size:1.4rem;color:var(--blue-d)}
+.logo span{color:var(--orange)}
+.logo small{display:block;font-family:Nunito;font-size:.62rem;letter-spacing:.26em;color:var(--mut);font-weight:800}
+nav a{margin-left:20px;font-weight:800;font-size:.92rem}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;transition:.3s}
+.btn:hover{background:var(--orange);transform:translateY(-2px)}
+.btn.yellow{background:var(--yellow);color:#1e293b}
+.btn.yellow:hover{background:var(--orange);color:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:82vh;align-items:center}
+.hero-copy{padding:7vw 5vw}
+.eyebrow{letter-spacing:.24em;font-weight:800;font-size:.75rem;color:var(--blue)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);margin:14px 0;color:var(--blue-d)}
+.hero h1 em{color:var(--orange);font-style:normal}
+.hero p.lead{font-size:1.1rem;color:#3d4a63;max-width:520px}
+.hero-cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-img{position:relative;padding:24px}
+.hero-img .main{border-radius:32px 32px 120px 32px;border:4px solid var(--yellow);height:520px;width:100%;object-fit:cover}
+.hero-img .badge-card{position:absolute;left:0;bottom:44px;background:#fff;border:3px solid var(--blue);border-radius:18px;padding:16px 20px;box-shadow:0 16px 40px rgba(30,58,138,.2);max-width:280px}
+.hero-img .badge-card b{color:var(--blue);font-size:1.3rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:28px}
+.stats div{background:#fff;border:3px solid var(--sky);border-radius:20px;padding:20px;text-align:center}
+.stats b{font-size:2rem;font-family:"Baloo 2";color:var(--blue)}
+section{padding:70px 5vw}
+.wrap{max-width:1140px;margin:auto}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);color:var(--blue-d)}
+.sub{color:var(--mut);max-width:620px;margin-top:8px}
+/* notice board tabs */
+.board{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:28px;align-items:start}
+.tabs{display:flex;gap:8px;margin-bottom:0}
+.tabs button{border:0;background:var(--sky);color:var(--blue-d);padding:12px 20px;border-radius:14px 14px 0 0;font-weight:800;cursor:pointer;font-family:Nunito}
+.tabs button.on{background:#fff;color:var(--blue)}
+.notice{background:#fff;border:3px solid var(--sky);border-radius:0 18px 18px 18px;padding:24px}
+.notice ul{list-style:none}
+.notice li{padding:12px 0;border-bottom:1px solid var(--line)}
+.notice li b{color:var(--orange)}
+.notice li:last-child{border-bottom:0}
+.events div{background:var(--blue-d);color:#fff;border-radius:16px;padding:20px;margin-bottom:14px;transition:.3s}
+.events div:hover{transform:translateX(6px);background:var(--blue)}
+.events div b{color:var(--yellow)}
+/* class explorer */
+.age-box{background:#fff;border:3px solid var(--sky);border-radius:22px;padding:26px;margin-top:26px}
+.age-box input[type=range]{width:100%;accent-color:var(--blue);margin:12px 0 4px}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
-.filters button{border:2px solid #14213d;background:#fff;padding:10px 18px;border-radius:999px;font-weight:800;cursor:pointer}.filters button.on{background:#14213d;color:#fff}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
-th{background:#14213d;color:#fff;text-align:left;padding:14px}td{padding:14px;border-bottom:1px solid #eee}
-tr:hover td{background:#fff8d6}
-.faculty{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:26px}
-.fac{background:#fff;border-radius:18px;overflow:hidden;text-align:center;padding-bottom:18px;transition:.3s}
-.fac:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,0,0,.14)}
-.fac img{width:130px;height:130px;object-fit:cover;border-radius:50%;margin:22px auto 12px;border:4px solid #f4b400}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-.gallery img{height:220px;width:100%;object-fit:cover;border-radius:16px;transition:.35s}.gallery img:hover{transform:scale(1.03)}
-.admit{background:#14213d;color:#fff;border-radius:26px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
-.admit img{border-radius:18px;height:100%;width:100%;object-fit:cover;min-height:280px}
-label{display:block;font-weight:700;font-size:.88rem;margin:12px 0 5px}
-input,select{width:100%;padding:13px;border:2px solid #d8d2bd;border-radius:12px;font:inherit}
-footer{background:#0d1526;color:#9aa7c2;padding:36px 5vw;text-align:center}footer a{color:#fff;font-weight:700}
+.filters button{border:2px solid var(--blue-d);background:#fff;padding:10px 18px;border-radius:999px;font-weight:800;cursor:pointer;font-family:Nunito}
+.filters button.on{background:var(--blue-d);color:#fff}
+.class-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.class-card{background:#fff;border:3px solid var(--sky);border-radius:20px;padding:22px;transition:.3s}
+.class-card:hover{transform:translateY(-5px);border-color:var(--yellow);box-shadow:0 16px 32px rgba(30,58,138,.14)}
+.class-card.match{border-color:var(--green);box-shadow:0 0 0 3px #bbf7d0}
+.class-card .age-tag{display:inline-block;background:var(--sky);color:var(--blue-d);font-weight:800;font-size:.78rem;padding:5px 12px;border-radius:999px}
+.class-card h3{margin:10px 0 4px;font-size:1.3rem}
+.class-card p{color:var(--mut);font-size:.95rem}
+.class-card .apply{display:inline-block;margin-top:12px;font-weight:800;color:var(--blue)}
+/* services */
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
-.svc div{background:#fff;border-radius:18px;padding:24px;border:2px solid #e6dfc8;transition:.3s}
-.svc div:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(0,0,0,.12)}
-.svc h3{font-family:"Libre Baskerville",serif;margin:8px 0 6px}
+.svc div{background:#fff;border-radius:20px;padding:24px;border:3px solid var(--sky);transition:.3s}
+.svc div:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(30,58,138,.12)}
+.svc h3{margin:8px 0 6px;font-size:1.2rem}
 .svc .ic{font-size:2rem}
-.vidwrap{background:#14213d;border-radius:26px;padding:36px;color:#fff}
+.svc p{color:var(--mut);font-size:.95rem}
+/* fee calculator */
+.calc{background:var(--blue-d);color:#fff;border-radius:26px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:26px}
+.calc h3{color:#fff;font-size:1.5rem}
+.calc label{display:block;font-weight:800;font-size:.9rem;margin:14px 0 5px;color:#bfdbfe}
+.calc select{width:100%;padding:13px;border-radius:12px;border:0;font:inherit}
+.calc .check{display:flex;align-items:center;gap:10px;margin-top:18px;font-weight:700}
+.calc .check input{width:20px;height:20px;accent-color:var(--yellow)}
+.calc-out{background:#fff;color:var(--ink);border-radius:18px;padding:24px}
+.calc-out .big{font-size:2rem;font-weight:800;color:var(--blue);font-family:"Baloo 2"}
+.calc-out .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+/* transport */
+.route-box{background:#fff;border:3px solid var(--sky);border-radius:22px;padding:26px;margin-top:26px}
+.route-box select{width:100%;max-width:420px;padding:13px;border:2px solid var(--line);border-radius:12px;font:inherit;margin-top:10px}
+.route-out{margin-top:16px;background:var(--sky);border-radius:14px;padding:18px;display:none}
+/* admission steps */
+.admit-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
+.admit-step{background:#fff;border:3px solid var(--sky);border-radius:20px;padding:22px;text-align:center}
+.admit-step .n{width:52px;height:52px;border-radius:50%;background:var(--yellow);color:#1e293b;font-family:"Baloo 2";font-size:1.4rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.admit-step p{color:var(--mut);font-size:.93rem}
+/* faculty */
+.faculty{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:26px}
+.fac{background:#fff;border-radius:20px;overflow:hidden;text-align:center;padding-bottom:18px;border:3px solid var(--sky);transition:.3s}
+.fac:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(30,58,138,.14)}
+.fac img{width:130px;height:130px;object-fit:cover;border-radius:50%;margin:22px auto 12px;border:4px solid var(--yellow)}
+.fac p{color:var(--mut);font-size:.93rem}
+/* video */
+.vidwrap{background:var(--blue-d);border-radius:26px;padding:36px;color:#fff}
 .vidwrap video{width:100%;border-radius:18px;display:block;margin-top:20px;background:#000}
+.vidwrap h2{color:#fff}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.gallery img{height:220px;width:100%;object-fit:cover;border-radius:16px;border:3px solid var(--sky);transition:.35s}
+.gallery img:hover{transform:scale(1.03)}
+/* testimonials */
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
+.testi{background:#fff;border:3px dashed var(--yellow);border-radius:20px;padding:22px}
+.testi .stars{color:var(--orange);letter-spacing:.15em}
+.testi p{font-style:italic;margin:10px 0}
+.sample-note{font-size:.82rem;color:var(--mut);margin-top:14px}
+/* faq */
+.faq{max-width:760px;margin:26px auto 0}
+.faq details{background:#fff;border:3px solid var(--sky);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-size:1.05rem}
+.faq p{color:var(--mut);margin-top:8px}
+/* included */
+.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:26px}
+.incl div{background:#fff;border:3px solid var(--sky);border-radius:16px;padding:20px}
+.incl b{color:var(--blue)}
+.incl p{color:var(--mut);font-size:.95rem;margin-top:4px}
+/* blog */
 .blog{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
-.blog article{background:#fff;border-radius:18px;overflow:hidden;border:2px solid #e6dfc8}
+.blog article{background:#fff;border-radius:18px;overflow:hidden;border:3px solid var(--sky)}
 .blog img{height:180px;width:100%;object-fit:cover}
 .blog div{padding:20px}
-.blog h3{font-family:"Libre Baskerville",serif;margin:6px 0}
+.blog h3{margin:6px 0;font-size:1.2rem}
+.blog p{color:var(--mut);font-size:.95rem}
+/* share/map/forms */
 .share{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .share a{padding:10px 18px;border-radius:999px;font-weight:800;color:#fff}
 .share .fb{background:#1877f2}.share .ig{background:#e1306c}.share .wa2{background:#25d366;color:#062b16}.share .x{background:#000}
-.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:26px}
-.incl div{background:#fff;border:2px solid #e6dfc8;border-radius:16px;padding:20px}
-.incl b{color:#b8860b}
-.mapwrap iframe{width:100%;height:320px;border:0;border-radius:18px;margin-top:20px}
-.formbox{background:#fff;border:2px solid #e6dfc8;border-radius:18px;padding:26px;margin-top:20px}
-.formbox textarea{width:100%;padding:13px;border:2px solid #d8d2bd;border-radius:12px;font:inherit;min-height:90px}
+.mapwrap iframe{width:100%;height:320px;border:0;border-radius:18px;margin-top:20px;border:3px solid var(--sky)}
+.formbox{background:#fff;border:3px solid var(--sky);border-radius:18px;padding:26px;margin-top:20px}
+.formbox label{display:block;font-weight:800;font-size:.9rem;margin:12px 0 5px}
+.formbox input,.formbox textarea{width:100%;padding:13px;border:2px solid var(--line);border-radius:12px;font:inherit}
 .okmsg{display:none;background:#e6f9ec;border:2px solid #25d366;color:#14532d;border-radius:12px;padding:14px;margin-top:14px;font-weight:700}
 .newsbox{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .newsbox input{flex:1;min-width:220px}
-.badge{display:inline-block;background:#f4b400;color:#14213d;font-weight:800;font-size:.8rem;letter-spacing:.12em;padding:8px 16px;border-radius:999px;margin-bottom:14px}
+footer{background:#0d1526;color:#9aa7c2;padding:40px 5vw;text-align:center}
+footer a{color:#fff;font-weight:700}
 .float-wa{position:fixed;right:18px;bottom:18px;z-index:100;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:.3s}
 .float-wa:hover{transform:scale(1.08)}
 .float-wa svg{width:32px;height:32px;fill:#fff}
-.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
-@media(max-width:700px){.hero,.split,.admit{grid-template-columns:1fr}.hero img{height:300px}.gallery{grid-template-columns:1fr 1fr}nav a:not(.wa){display:none}}
-.note{font-size:.85rem;color:#7a7462;margin-top:10px}
-</style></head><body>
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr}
+  .hero-img .main{height:340px}
+  .board,.calc{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  nav a:not(.btn){display:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">✦ DEMO WEBSITE &nbsp;•&nbsp; <b>Demo Website By Ruffy Web Studio</b> &nbsp;•&nbsp; NOT A REAL SCHOOL — DESIGN SAMPLE</div>
 <div class="banner">🎓 ADMISSIONS OPEN 2026–27 • PLAYGROUP TO MATRIC • LIMITED SEATS</div>
-<header><div class="logo">Bright Future <span>Academy</span></div><nav><a href="#classes">Classes</a><a href="#faculty">Faculty</a><a href="#admission">Admission</a><a class="wa" href="https://wa.me/923053702871?text=Hello%20Bright%20Future%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20admission.">WhatsApp</a></nav></header>
-<section class="hero"><div class="hero-txt"><span class="badge">✦ DEMO WEBSITE BY RUFFY WEB STUDIO</span><p style="letter-spacing:.22em;font-weight:800;color:#b8860b">PLAYGROUP TO MATRIC • EST. 2009</p><h1>Where bright<br><span>futures begin.</span></h1><p style="margin-top:14px;color:#3d4a63;max-width:480px">Small classes, caring teachers and a campus where every child is known by name. Explore the classes, meet the faculty and apply for admission below.</p><a class="btn" href="#admission">Apply for Admission →</a> <a class="btn gold" href="#classes">Explore Classes</a><p class="note">Fees and admission details are confirmed on enquiry.</p></div><img src="https://picsum.photos/seed/brightfuture-1/1200/900" alt="Bright classroom with students at Bright Future Academy"></section>
-<section class="wrap reveal"><div class="stats"><div><b>850+</b><br>Happy students</div><div><b>45</b><br>Expert teachers</div><div><b>16</b><br>Years of teaching</div><div><b>98%</b><br>Matric result</div></div>
-<div class="split"><div class="notice"><h3>📋 Notice Board</h3><ul><li><b>NEW</b> — Admissions open for Playgroup to Class 8. Apply before seats fill.</li><li><b>DEC 30</b> — Annual Sports Day rehearsals begin on the main ground.</li><li><b>JAN 05</b> — Parent–Teacher Meeting, 10 AM – 1 PM.</li><li><b>JAN 12</b> — Science Fair: projects from Classes 6–8 on display.</li></ul></div>
-<div class="events"><h3 style="font-family:'Libre Baskerville',serif;margin-bottom:12px">📰 News &amp; Events</h3><div><b>Science Fair 2026</b><br>Our students present 40+ projects — parents welcome.</div><div><b>Sports Day Champions</b><br>Bright Future wins the inter-school cricket final.</div><div><b>New Library Wing</b><br>2,000 new books, a reading corner and study hall.</div></div></div></section>
-<section id="classes" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#b8860b">CLASSES</p><h2>Find the right class for your child.</h2><div class="filters"><button class="on" onclick="filterCls('all',this)">All Classes</button><button onclick="filterCls('early',this)">Early Years</button><button onclick="filterCls('primary',this)">Primary</button><button onclick="filterCls('middle',this)">Middle</button></div>
-<table><thead><tr><th>Class</th><th>Ages</th><th>Focus</th><th></th></tr></thead><tbody id="clsBody">
-<tr data-c="early"><td><b>Playgroup</b></td><td>3 – 4</td><td>Play, language, confidence</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-<tr data-c="early"><td><b>Nursery &amp; KG</b></td><td>4 – 6</td><td>Reading, numbers, manners</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-<tr data-c="primary"><td><b>Class 1 – 3</b></td><td>6 – 9</td><td>English, maths, science basics</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-<tr data-c="primary"><td><b>Class 4 – 5</b></td><td>9 – 11</td><td>Strong basics, computers, sports</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-<tr data-c="middle"><td><b>Class 6 – 8</b></td><td>11 – 14</td><td>Science, maths, leadership</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-<tr data-c="middle"><td><b>Class 9 – 10 (Matric)</b></td><td>14 – 16</td><td>Board exam preparation</td><td><a href="#admission"><b>Apply →</b></a></td></tr>
-</tbody></table></section>
-<section id="services" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#b8860b">OUR SERVICES</p><h2>Everything your child needs, under one roof.</h2><div class="svc">
-<div><span class="ic">📚</span><h3>Playgroup &amp; Early Years</h3><p>Play-based learning, phonics and confidence building for ages 3–6 in small, caring classes.</p></div>
-<div><span class="ic">✏️</span><h3>Primary &amp; Middle Classes</h3><p>Strong English, maths and science from Class 1 to 8, with regular tests and parent updates.</p></div>
-<div><span class="ic">🎓</span><h3>Matric Preparation</h3><p>Focused board-exam coaching for Class 9–10, past papers, revision plans and mock exams.</p></div>
-<div><span class="ic">🚌</span><h3>Safe School Transport</h3><p>GPS-tracked buses with trained drivers and attendants covering all major areas of the city.</p></div>
-<div><span class="ic">⚽</span><h3>Sports &amp; Activities</h3><p>Cricket, football, art, debate and scouts — every child joins at least one club each term.</p></div>
-<div><span class="ic">💻</span><h3>Computer &amp; Library</h3><p>A modern computer lab, a 2,000-book library and a quiet study hall open all school day.</p></div>
-</div></section>
-<section id="video" class="wrap reveal"><div class="vidwrap"><p style="letter-spacing:.2em;font-weight:800;color:#f4b400">CAMPUS TOUR</p><h2 style="color:#fff">Take a look inside Bright Future Academy.</h2><p style="color:#c4cede;margin-top:10px">A quick tour of our classrooms, library and playground — see where your child will learn and grow.</p><video controls preload="metadata" poster="https://picsum.photos/seed/brightfuture-video/1200/675"><source src="https://videos.pexels.com/video-files/3196344/3196344-uhd_2560_1440_25fps.mp4" type="video/mp4">Your browser does not support the video tag.</video></div></section>
-<section id="faculty" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#b8860b">FACULTY</p><h2>Teachers who know every child by name.</h2><div class="faculty">
-<div class="fac"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Principal Ms Fatima A"><h3>Ms. Fatima A.</h3><p style="color:#5a6a85">Principal<br>20 years in education</p></div>
-<div class="fac"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Mr Ahmed R, maths teacher"><h3>Mr. Ahmed R.</h3><p style="color:#5a6a85">Mathematics<br>Head of Middle School</p></div>
-<div class="fac"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Ms Hina S, English teacher"><h3>Ms. Hina S.</h3><p style="color:#5a6a85">English<br>Reading &amp; debate club</p></div>
-<div class="fac"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Mr Usman T, science teacher"><h3>Mr. Usman T.</h3><p style="color:#5a6a85">Science<br>Science Fair lead</p></div>
-</div>
-<div class="gallery"><img src="https://picsum.photos/seed/brightfuture-2/800/600" alt="School library aisle"><img src="https://picsum.photos/seed/brightfuture-3/800/600" alt="Stack of books"><img src="https://picsum.photos/seed/brightfuture-4/800/600" alt="Learning blocks and classroom fun"></div></section>
-<section id="admission" class="wrap reveal"><div class="admit"><form onsubmit="submitAdm(event)"><p style="letter-spacing:.2em;font-weight:800;color:#f4b400">ADMISSION FORM</p><h2 style="color:#fff">Apply for admission</h2><p style="color:#c4cede">Fill this in — we will call you back and confirm the class, fee and visit date on enquiry.</p>
-<label>Parent name</label><input required placeholder="e.g. Ahmed Raza">
-<label>Child name &amp; age</label><input required placeholder="e.g. Ayesha, 7 years">
-<label>Class applying for</label><select><option>Playgroup</option><option>Nursery / KG</option><option>Class 1 – 3</option><option>Class 4 – 5</option><option>Class 6 – 8</option><option>Class 9 – 10 (Matric)</option></select>
-<label>Phone / WhatsApp</label><input required placeholder="+92 3XX XXXXXXX">
-<button class="btn gold" style="width:100%">Send Application on WhatsApp →</button></form>
-<img src="https://picsum.photos/seed/brightfuture-5/800/600" alt="Graduates throwing caps at sunset"></div>
-<p style="margin-top:20px;text-align:center">Phone <b>(021) 555-0142</b> • Email <b>info@brightfutureacademy.example</b> • Campus: Main Campus Road, Karachi<br>Want a website like this for your business? WhatsApp <a href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business"><b>Ruffy Web Studio</b></a></p></section>
-<section id="included" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#b8860b">WHAT'S INCLUDED IN YOUR WEBSITE</p><h2>Every website by Ruffy Web Studio comes with all of this.</h2>
-<div class="incl">
-<div><b>✓ Fully Responsive</b><p>Looks perfect on mobile, tablet and desktop — your customers browse from any device.</p></div>
-<div><b>✓ Fast Loading</b><p>Optimised images and clean code so your site opens in seconds, not minutes.</p></div>
-<div><b>✓ 24/7 Support</b><p>Help whenever you need it — message us any time and we will get back to you fast.</p></div>
-<div><b>✓ SEO Ready</b><p>Title, meta description and Open Graph tags so Google and social media show your site properly.</p></div>
-<div><b>✓ Contact &amp; Enquiry Forms</b><p>Working forms that confirm instantly and open WhatsApp with the customer's message.</p></div>
-<div><b>✓ Blog &amp; News</b><p>A built-in news section to share updates, events and offers with your visitors.</p></div>
-<div><b>✓ Social Share Buttons</b><p>One-tap sharing to Facebook, Instagram, WhatsApp and X so your visitors spread the word.</p></div>
-<div><b>✓ Google Maps</b><p>Your location embedded right on the page, so customers can find you easily.</p></div>
-<div><b>✓ Newsletter Opt-In</b><p>Collect emails from interested visitors and keep them updated about your business.</p></div>
-</div>
-<h3 style="font-family:'Libre Baskerville',serif;margin-top:44px">📰 Latest News &amp; Blog</h3>
-<div class="blog">
-<article><img src="https://picsum.photos/seed/brightfuture-6/800/600" alt="Science fair projects on display"><div><p style="font-size:.85rem;color:#b8860b;font-weight:800">DEC 28, 2026</p><h3>Science Fair 2026: 40+ Student Projects on Display</h3><p style="color:#5a6a85">From working volcanoes to solar-powered cars — our young scientists impressed every visitor.</p></div></article>
-<article><img src="https://picsum.photos/seed/brightfuture-7/800/600" alt="Students celebrating a cricket win"><div><p style="font-size:.85rem;color:#b8860b;font-weight:800">DEC 20, 2026</p><h3>Sports Day Champions: Inter-School Cricket Final Win</h3><p style="color:#5a6a85">Bright Future lifts the trophy after a thrilling last-over finish. Full match report inside.</p></div></article>
-<article><img src="https://picsum.photos/seed/brightfuture-8/800/600" alt="New library wing with bookshelves"><div><p style="font-size:.85rem;color:#b8860b;font-weight:800">DEC 12, 2026</p><h3>New Library Wing Opens with 2,000 Books</h3><p style="color:#5a6a85">A bright new reading corner, study hall and story-time sessions for our youngest readers.</p></div></article>
-</div>
-<div class="share"><span style="font-weight:800;align-self:center">Share this page:</span>
-<a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">Facebook</a>
-<a class="ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
-<a class="wa2" href="https://wa.me/?text=Check%20out%20Bright%20Future%20Academy%20%E2%80%94%20Demo%20Website%20by%20Ruffy%20Web%20Studio%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">WhatsApp</a>
-<a class="x" href="https://twitter.com/intent/tweet?text=Bright%20Future%20Academy%20%E2%80%94%20Demo%20Website%20by%20Ruffy%20Web%20Studio&amp;url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">X</a>
-</div>
-<div class="mapwrap"><h3 style="font-family:'Libre Baskerville',serif;margin-top:36px">📍 Find Our Campus</h3><iframe title="Bright Future Academy location map" src="https://www.google.com/maps?q=Karachi,+Pakistan&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-<div class="formbox"><h3 style="font-family:'Libre Baskerville',serif">✉️ Contact Us</h3><p style="color:#5a6a85">Questions about classes, transport or fees? Send us a message and we will reply within one working day.</p>
-<form onsubmit="confirmForm(event,'contactOk')"><label>Your name</label><input required placeholder="Your full name"><label>Email</label><input type="email" required placeholder="you@example.com"><label>Message</label><textarea required placeholder="Write your question here..."></textarea><button class="btn" style="width:100%;border:0;cursor:pointer">Send Message →</button></form><div class="okmsg" id="contactOk">✓ Thank you! Your message has been received. We will reply within one working day.</div></div>
-<div class="formbox"><h3 style="font-family:'Libre Baskerville',serif">📬 Stay Updated — Join Our Newsletter</h3><p style="color:#5a6a85">Get admission dates, event news and results in your inbox. No spam, unsubscribe anytime.</p>
-<form class="newsbox" onsubmit="confirmForm(event,'newsOk')"><input type="email" required placeholder="Your email address"><button class="btn gold" style="border:0;cursor:pointer;margin-top:0">Subscribe</button></form><div class="okmsg" id="newsOk">✓ Subscribed! You will now receive our news and admission updates.</div></div>
+<header>
+  <div class="logo">Bright Future <span>Academy</span><small>PLAYGROUP TO MATRIC • EST. 2009</small></div>
+  <nav>
+    <a href="#classes">Classes</a><a href="#fees">Fees</a><a href="#faculty">Faculty</a><a href="#admission">Admission</a>
+    <a class="btn" style="padding:10px 20px;margin-left:20px" href="#admission">Apply Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">PLAYGROUP TO MATRIC • KARACHI</p>
+    <h1>Where bright<br><em>futures begin.</em></h1>
+    <p class="lead">Small classes, caring teachers and a campus where every child is known by name. Find your child's class by age below, check the fee, and apply online.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#admission">Apply for Admission →</a>
+      <a class="btn yellow" href="#classes">Find My Child's Class</a>
+    </div>
+    <div class="stats">
+      <div><b>850+</b><br>Happy students</div>
+      <div><b>45</b><br>Expert teachers</div>
+      <div><b>16</b><br>Years of teaching</div>
+      <div><b>98%</b><br>Matric result</div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img class="main" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80" alt="Books, apple and learning blocks">
+    <div class="badge-card"><b>🎒 Admissions open</b><br>Playgroup to Class 8 — apply before seats fill.</div>
+  </div>
 </section>
-<footer><b style="color:#fff">Bright Future Academy</b> — Demo Website By Ruffy Web Studio<br><span style="color:#f4b400;font-weight:800">Demo Website By Ruffy Web Studio</span><br><br>
-<a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website">Hire Me on Fiverr</a> •
-<a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a> •
-<a href="https://www.instagram.com/ruffy_web_studio/">@ruffy_web_studio</a> •
-<a href="https://wa.me/923053702871">WhatsApp</a> •
-<a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Official Website</a><br><br>
-Demo website for illustration. School contact (demo): (021) 555-0142 • info@brightfutureacademy.example • Fees are confirmed on enquiry.</footer>
+
+<section class="wrap reveal">
+  <div class="board">
+    <div>
+      <div class="tabs">
+        <button class="on" onclick="boardTab('notices',this)">📋 Notice Board</button>
+        <button onclick="boardTab('dates',this)">📅 Important Dates</button>
+      </div>
+      <div class="notice" id="boardNotices">
+        <ul>
+          <li><b>NEW</b> — Admissions open for Playgroup to Class 8. Apply before seats fill.</li>
+          <li><b>DEC 30</b> — Annual Sports Day rehearsals begin on the main ground.</li>
+          <li><b>JAN 05</b> — Parent–Teacher Meeting, 10 AM – 1 PM.</li>
+          <li><b>JAN 12</b> — Science Fair: projects from Classes 6–8 on display.</li>
+        </ul>
+      </div>
+      <div class="notice" id="boardDates" style="display:none">
+        <ul>
+          <li><b>JAN 05</b> — Parent–Teacher Meeting, 10 AM – 1 PM.</li>
+          <li><b>JAN 12</b> — Science Fair, Classes 6–8.</li>
+          <li><b>JAN 20</b> — Annual Sports Day, main ground.</li>
+          <li><b>FEB 01</b> — New term begins for all classes.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="events">
+      <h3 style="margin-bottom:12px">📰 News &amp; Events</h3>
+      <div><b>Science Fair 2026</b><br>Our students present 40+ projects — parents welcome.</div>
+      <div><b>Sports Day Champions</b><br>Bright Future wins the inter-school cricket final.</div>
+      <div><b>New Library Wing</b><br>2,000 new books, a reading corner and study hall.</div>
+    </div>
+  </div>
+</section>
+
+<section id="classes" class="wrap reveal">
+  <p class="eyebrow">CLASSES</p>
+  <h2>Find the right class for your child.</h2>
+  <p class="sub">Move the age slider — matching classes light up in green. Or filter by stage.</p>
+  <div class="age-box">
+    <label for="ageRange" style="font-weight:800">My child is <b id="ageOut" style="color:var(--blue)">7 years old</b></label>
+    <input type="range" id="ageRange" min="3" max="16" value="7" oninput="ageFilter(this.value)">
+    <div style="display:flex;justify-content:space-between;font-size:.85rem;color:var(--mut);font-weight:700"><span>3 years</span><span>16 years</span></div>
+  </div>
+  <div class="filters">
+    <button class="on" onclick="filterCls('all',this)">All Classes</button>
+    <button onclick="filterCls('early',this)">Early Years</button>
+    <button onclick="filterCls('primary',this)">Primary</button>
+    <button onclick="filterCls('middle',this)">Middle &amp; Matric</button>
+  </div>
+  <div class="class-cards" id="classCards">
+    <article class="class-card" data-c="early" data-min="3" data-max="4"><span class="age-tag">AGES 3 – 4</span><h3>Playgroup</h3><p>Play, language and confidence — learning through stories, songs and games.</p><a class="apply" href="#admission">Apply →</a></article>
+    <article class="class-card" data-c="early" data-min="4" data-max="6"><span class="age-tag">AGES 4 – 6</span><h3>Nursery &amp; KG</h3><p>Reading, numbers and manners in small, caring classes with a class teacher.</p><a class="apply" href="#admission">Apply →</a></article>
+    <article class="class-card" data-c="primary" data-min="6" data-max="9"><span class="age-tag">AGES 6 – 9</span><h3>Class 1 – 3</h3><p>English, maths and science basics, with reading time every single day.</p><a class="apply" href="#admission">Apply →</a></article>
+    <article class="class-card" data-c="primary" data-min="9" data-max="11"><span class="age-tag">AGES 9 – 11</span><h3>Class 4 – 5</h3><p>Strong basics, computers and sports — plus the first science projects.</p><a class="apply" href="#admission">Apply →</a></article>
+    <article class="class-card" data-c="middle" data-min="11" data-max="14"><span class="age-tag">AGES 11 – 14</span><h3>Class 6 – 8</h3><p>Science, maths and leadership — debate, scouts and the Science Fair.</p><a class="apply" href="#admission">Apply →</a></article>
+    <article class="class-card" data-c="middle" data-min="14" data-max="16"><span class="age-tag">AGES 14 – 16</span><h3>Class 9 – 10 (Matric)</h3><p>Focused board-exam coaching: past papers, revision plans and mock exams.</p><a class="apply" href="#admission">Apply →</a></article>
+  </div>
+</section>
+
+<section id="services" class="wrap reveal">
+  <p class="eyebrow">OUR SERVICES</p>
+  <h2>Our Services</h2>
+  <div class="svc">
+    <div><span class="ic">📚</span><h3>Playgroup &amp; Early Years</h3><p>Play-based learning, phonics and confidence building for ages 3–6 in small, caring classes.</p></div>
+    <div><span class="ic">✏️</span><h3>Primary &amp; Middle Classes</h3><p>Strong English, maths and science from Class 1 to 8, with regular tests and parent updates.</p></div>
+    <div><span class="ic">🎓</span><h3>Matric Preparation</h3><p>Focused board-exam coaching for Class 9–10, past papers, revision plans and mock exams.</p></div>
+    <div><span class="ic">🚌</span><h3>Safe School Transport</h3><p>GPS-tracked buses with trained drivers and attendants covering all major areas of the city.</p></div>
+    <div><span class="ic">⚽</span><h3>Sports &amp; Activities</h3><p>Cricket, football, art, debate and scouts — every child joins at least one club each term.</p></div>
+    <div><span class="ic">💻</span><h3>Computer &amp; Library</h3><p>A modern computer lab, a 2,000-book library and a quiet study hall open all school day.</p></div>
+  </div>
+</section>
+
+<section id="fees" class="wrap reveal">
+  <p class="eyebrow">FEE CALCULATOR</p>
+  <h2>Check the monthly fee in seconds.</h2>
+  <p class="sub">Pick a class, add transport if you need it, and see the estimate. Final fees are confirmed on enquiry after admission.</p>
+  <div class="calc">
+    <div>
+      <h3>Build your estimate</h3>
+      <label for="feeClass">Class applying for</label>
+      <select id="feeClass" onchange="calcFee()">
+        <option value="8000|Playgroup">Playgroup</option>
+        <option value="10000|Nursery / KG">Nursery / KG</option>
+        <option value="12000|Class 1 – 3" selected>Class 1 – 3</option>
+        <option value="14000|Class 4 – 5">Class 4 – 5</option>
+        <option value="16000|Class 6 – 8">Class 6 – 8</option>
+        <option value="18000|Class 9 – 10 (Matric)">Class 9 – 10 (Matric)</option>
+      </select>
+      <label for="feeKids">Number of children enrolling</label>
+      <select id="feeKids" onchange="calcFee()">
+        <option value="1">1 child</option>
+        <option value="2">2 children (10% sibling discount)</option>
+        <option value="3">3 children (10% sibling discount)</option>
+      </select>
+      <label class="check"><input type="checkbox" id="feeBus" onchange="calcFee()"> Add school transport (Rs. 3,500 / month)</label>
+      <label class="check"><input type="checkbox" id="feeMeal" onchange="calcFee()"> Add lunch plan (Rs. 2,000 / month)</label>
+    </div>
+    <div class="calc-out">
+      <p style="font-weight:800;color:var(--mut);font-size:.85rem;letter-spacing:.12em">ESTIMATED MONTHLY FEE</p>
+      <p class="big" id="feeTotal">Rs. 12,000</p>
+      <p id="feeClassName" style="font-weight:800;margin-top:4px">Class 1 – 3</p>
+      <div id="feeBreakdown" style="margin-top:10px"></div>
+      <p style="color:var(--mut);font-size:.88rem;margin-top:12px">Admission fee (one-time) and books are confirmed on enquiry. Sibling discount applies from the second child.</p>
+      <a class="btn" href="#admission" style="margin-top:14px">Apply With This Fee →</a>
+    </div>
+  </div>
+  <div class="route-box">
+    <h3 style="font-size:1.4rem">🚌 Does our bus come to your area?</h3>
+    <p style="color:var(--mut)">Pick your area and see the bus route and pick-up time.</p>
+    <select id="areaSel" onchange="checkRoute(this.value)">
+      <option value="">— Select your area —</option>
+      <option value="Gulshan-e-Iqbal|Route 1 — Gulshan, Gulistan-e-Johar|7:00 AM pick-up • 2:30 PM drop-off">Gulshan-e-Iqbal</option>
+      <option value="North Nazimabad|Route 2 — North Nazimabad, Nazimabad|7:15 AM pick-up • 2:45 PM drop-off">North Nazimabad</option>
+      <option value="Clifton / DHA|Route 3 — Clifton, DHA Phase 1–4|7:30 AM pick-up • 3:00 PM drop-off">Clifton / DHA</option>
+      <option value="Malir / Korangi|Route 4 — Malir, Korangi, Landhi|6:45 AM pick-up • 2:15 PM drop-off">Malir / Korangi</option>
+      <option value="Other area|No fixed route yet — call us and we will check|We add new stops every term when enough families join from an area.">Other area</option>
+    </select>
+    <div class="route-out" id="routeOut"></div>
+  </div>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow">ADMISSION — 4 EASY STEPS</p>
+  <h2>From enquiry to first day of school.</h2>
+  <div class="admit-steps">
+    <div class="admit-step"><div class="n">1</div><h3>Apply Online</h3><p>Fill the form below — it takes two minutes.</p></div>
+    <div class="admit-step"><div class="n">2</div><h3>Visit &amp; Meet Us</h3><p>We call you back and fix a campus visit date.</p></div>
+    <div class="admit-step"><div class="n">3</div><h3>Assessment</h3><p>A friendly, short assessment for the right class.</p></div>
+    <div class="admit-step"><div class="n">4</div><h3>Welcome!</h3><p>Fee confirmed, books issued — first day of school.</p></div>
+  </div>
+</section>
+
+<section id="video" class="wrap reveal">
+  <div class="vidwrap">
+    <p class="eyebrow" style="color:var(--yellow)">CAMPUS TOUR</p>
+    <h2>Take a look inside Bright Future Academy.</h2>
+    <p style="color:#c4cede;margin-top:10px">A quick tour of our classrooms, library and playground — see where your child will learn and grow.</p>
+    <video controls preload="metadata" poster="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1600&q=80"><source src="https://videos.pexels.com/video-files/5198159/5198159-hd_1920_1080_25fps.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+    <p style="font-size:.85rem;color:#9aa7c2;margin-top:10px">Video: Pexels stock footage.</p>
+  </div>
+</section>
+
+<section id="faculty" class="wrap reveal">
+  <p class="eyebrow">FACULTY</p>
+  <h2>Teachers who know every child by name.</h2>
+  <div class="faculty">
+    <div class="fac"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80" alt="Principal Ms Fatima A" loading="lazy"><h3>Ms. Fatima A.</h3><p>Principal<br>20 years in education</p></div>
+    <div class="fac"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1600&q=80" alt="Mr Ahmed R, maths teacher" loading="lazy"><h3>Mr. Ahmed R.</h3><p>Mathematics<br>Head of Middle School</p></div>
+    <div class="fac"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=1600&q=80" alt="Ms Hina S, English teacher" loading="lazy"><h3>Ms. Hina S.</h3><p>English<br>Reading &amp; debate club</p></div>
+    <div class="fac"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1600&q=80" alt="Mr Usman T, science teacher" loading="lazy"><h3>Mr. Usman T.</h3><p>Science<br>Science Fair lead</p></div>
+  </div>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1600&q=80" alt="School library aisle" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80" alt="Students in a classroom" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1600&q=80" alt="Teacher with students in a classroom" loading="lazy">
+  </div>
+</section>
+
+<section id="admission" class="wrap reveal">
+  <p class="eyebrow">ADMISSION FORM</p>
+  <h2>Apply for admission</h2>
+  <p class="sub">Fill this in — we will call you back and confirm the class, fee and visit date on enquiry.</p>
+  <div class="formbox" style="max-width:720px;margin:26px auto 0">
+    <form onsubmit="submitAdm(event)">
+      <label>Parent name</label><input id="admParent" required placeholder="e.g. Ahmed Raza">
+      <label>Child name &amp; age</label><input required placeholder="e.g. Maryam, 7 years">
+      <label>Class applying for</label>
+      <select id="admClass"><option>Playgroup</option><option>Nursery / KG</option><option>Class 1 – 3</option><option>Class 4 – 5</option><option>Class 6 – 8</option><option>Class 9 – 10 (Matric)</option></select>
+      <label>Phone / WhatsApp</label><input required placeholder="+92 3XX XXXXXXX">
+      <button class="btn yellow" type="submit" style="width:100%;border:0;cursor:pointer">Send Application on WhatsApp →</button>
+    </form>
+    <div class="okmsg" id="admOk">✓ Thank you! Your application is ready — WhatsApp opened with your details. We will call you back to confirm the visit date.</div>
+    <p style="margin-top:18px;text-align:center">Phone <b>(021) 555-0142</b> • Email <b>info@brightfutureacademy.example</b> • Campus: Main Campus Road, Karachi<br>Want a website like this for your business? WhatsApp <a href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business"><b>Ruffy Web Studio</b></a></p>
+  </div>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow">WHAT PARENTS SAY</p>
+  <h2>Sample reviews — showing how reviews look on the site.</h2>
+  <div class="testis">
+    <div class="testi"><span class="stars">★★★★★</span><p>“The fee calculator told us the exact monthly cost before we even visited. No hidden charges, and the teachers know my daughter by name.”</p><b>— Rabia A., parent of Class 2 student</b></div>
+    <div class="testi"><span class="stars">★★★★★</span><p>“My son hated school before. Now he asks about the Science Fair every morning. The bus picks him up on time, every day.”</p><b>— Imran K., parent of Class 6 student</b></div>
+    <div class="testi"><span class="stars">★★★★★</span><p>“The parent–teacher meetings are real conversations, not five-minute rushes. We always know exactly how our child is doing.”</p><b>— Sana M., parent of KG student</b></div>
+  </div>
+  <p class="sample-note">These are sample reviews written to demonstrate the website design. They are not real parent reviews.</p>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow" style="text-align:center;display:block">GOOD TO KNOW</p>
+  <h2 style="text-align:center">Questions, answered.</h2>
+  <div class="faq">
+    <details><summary>What documents are needed for admission?</summary><p>Your child's birth certificate (B-Form), two passport photos, and the previous school's report card if your child has attended school before. Bring originals to the campus visit — we take copies there.</p></details>
+    <details><summary>Is there a sibling discount?</summary><p>Yes — the second and third child each get a 10% discount on the monthly fee. Try the fee calculator above to see your total.</p></details>
+    <details><summary>Does the school bus come to my area?</summary><p>We run four routes across Karachi. Pick your area in the transport checker above — if your area has no route yet, call us and we will check whether enough families are joining from there.</p></details>
+  </div>
+</section>
+
+<section id="included" class="wrap reveal">
+  <p class="eyebrow">WHAT'S INCLUDED IN YOUR WEBSITE</p>
+  <h2>What's Included In Your Website</h2>
+  <div class="incl">
+    <div><b>✓ Fully Responsive</b><p>Looks perfect on mobile, tablet and desktop — your customers browse from any device.</p></div>
+    <div><b>✓ Fast Loading</b><p>Optimised images and clean code so your site opens in seconds, not minutes.</p></div>
+    <div><b>✓ 24/7 Support</b><p>Help whenever you need it — message us any time and we will get back to you fast.</p></div>
+    <div><b>✓ SEO Ready</b><p>Title, meta description and Open Graph tags so Google and social media show your site properly.</p></div>
+    <div><b>✓ Contact &amp; Enquiry Forms</b><p>Working forms that confirm instantly and open WhatsApp with the customer's message.</p></div>
+    <div><b>✓ Fee Calculator</b><p>Parents check monthly fees themselves — fewer calls, more applications.</p></div>
+    <div><b>✓ Blog &amp; News</b><p>A built-in news section to share updates, events and offers with your visitors.</p></div>
+    <div><b>✓ Social Share Buttons</b><p>One-tap sharing to Facebook, Instagram, WhatsApp and X so your visitors spread the word.</p></div>
+    <div><b>✓ Google Maps</b><p>Your location embedded right on the page, so customers can find you easily.</p></div>
+    <div><b>✓ Newsletter Opt-In</b><p>Collect emails from interested visitors and keep them updated about your business.</p></div>
+  </div>
+  <h3 style="margin-top:44px">📰 Latest News &amp; Blog</h3>
+  <div class="blog">
+    <article><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1600&q=80" alt="Empty classroom with desks" loading="lazy"><div><p style="font-size:.85rem;color:var(--orange);font-weight:800">DEC 28, 2026</p><h3>Science Fair 2026: 40+ Student Projects on Display</h3><p>From working volcanoes to solar-powered cars — our young scientists impressed every visitor.</p></div></article>
+    <article><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80" alt="Graduates celebrating" loading="lazy"><div><p style="font-size:.85rem;color:var(--orange);font-weight:800">DEC 20, 2026</p><h3>Sports Day Champions: Inter-School Cricket Final Win</h3><p>Bright Future lifts the trophy after a thrilling last-over finish. Full match report inside.</p></div></article>
+    <article><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1600&q=80" alt="New library wing with bookshelves" loading="lazy"><div><p style="font-size:.85rem;color:var(--orange);font-weight:800">DEC 12, 2026</p><h3>New Library Wing Opens with 2,000 Books</h3><p>A bright new reading corner, study hall and story-time sessions for our youngest readers.</p></div></article>
+  </div>
+  <div class="share"><span style="font-weight:800;align-self:center">Share this page:</span>
+    <a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">Facebook</a>
+    <a class="ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
+    <a class="wa2" href="https://wa.me/?text=Check%20out%20Bright%20Future%20Academy%20%E2%80%94%20Demo%20Website%20by%20Ruffy%20Web%20Studio%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="x" href="https://twitter.com/intent/tweet?text=Bright%20Future%20Academy%20%E2%80%94%20Demo%20Website%20by%20Ruffy%20Web%20Studio&amp;url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-school%2F" target="_blank" rel="noopener">X</a>
+  </div>
+  <div class="mapwrap"><h3 style="margin-top:36px">📍 Find Our Campus</h3><iframe title="Bright Future Academy location map" src="https://www.google.com/maps?q=Karachi,+Pakistan&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  <div class="formbox">
+    <h3>✉️ Contact Us</h3>
+    <p style="color:var(--mut)">Questions about classes, transport or fees? Send us a message and we will reply within one working day.</p>
+    <form onsubmit="confirmForm(event,'contactOk')">
+      <label>Your name</label><input required placeholder="Your full name">
+      <label>Email</label><input type="email" required placeholder="you@example.com">
+      <label>Message</label><textarea required placeholder="Write your question here..."></textarea>
+      <button class="btn" style="width:100%;border:0;cursor:pointer">Send Message →</button>
+    </form>
+    <div class="okmsg" id="contactOk">✓ Thank you! Your message has been received. We will reply within one working day.</div>
+  </div>
+  <div class="formbox">
+    <h3>📬 Stay Updated — Join Our Newsletter</h3>
+    <p style="color:var(--mut)">Get admission dates, event news and results in your inbox. No spam, unsubscribe anytime.</p>
+    <form class="newsbox" onsubmit="confirmForm(event,'newsOk')"><input type="email" required placeholder="Your email address"><button class="btn yellow" style="border:0;cursor:pointer;margin-top:0">Subscribe</button></form>
+    <div class="okmsg" id="newsOk">✓ Subscribed! You will now receive our news and admission updates.</div>
+  </div>
+</section>
+
+<footer>
+  <b style="color:#fff">Bright Future Academy</b> — Demo Website By Ruffy Web Studio<br>
+  <span style="color:#fbbf24;font-weight:800">Demo Website By Ruffy Web Studio</span><br><br>
+  <a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website">Hire Me on Fiverr</a> •
+  <a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a> •
+  <a href="https://www.instagram.com/ruffy_web_studio/">@ruffy_web_studio</a> •
+  <a href="https://wa.me/923053702871">WhatsApp +92 305 3702871</a> •
+  <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Official Website</a><br><br>
+  Demo website for illustration. School contact (demo): (021) 555-0142 • info@brightfutureacademy.example • Fees are confirmed on enquiry.
+</footer>
+
 <a class="float-wa" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9.9.9-4.8-.3-.5c-1-1.6-1.5-3.4-1.5-5.3 0-5.4 4.4-9.8 9.8-9.8S25.8 9.6 25.8 15 22.4 24.8 16 24.8zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
+
 <script>
-function filterCls(c,b){document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('#clsBody tr').forEach(r=>r.style.display=(c==='all'||r.dataset.c===c)?'':'none');}
-function submitAdm(e){e.preventDefault();const f=e.target;const msg='Hello Bright Future Academy, I would like to apply for admission. Parent: '+f.querySelector('input').value+'.';window.open('https://wa.me/923053702871?text='+encodeURIComponent(msg),'_blank');}
+function boardTab(which,btn){document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));btn.classList.add('on');document.getElementById('boardNotices').style.display=which==='notices'?'':'none';document.getElementById('boardDates').style.display=which==='dates'?'':'none';}
+let currentStage='all';
+function ageFilter(age){
+  document.getElementById('ageOut').textContent=age+' years old';
+  document.querySelectorAll('#classCards .class-card').forEach(c=>{
+    const match=parseInt(age)>=parseInt(c.dataset.min)&&parseInt(age)<=parseInt(c.dataset.max);
+    c.classList.toggle('match',match);
+  });
+}
+function filterCls(c,b){
+  currentStage=c;
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  document.querySelectorAll('#classCards .class-card').forEach(r=>r.style.display=(c==='all'||r.dataset.c===c)?'':'none');
+}
+function calcFee(){
+  const v=document.getElementById('feeClass').value.split('|');
+  const base=parseInt(v[0]),name=v[1];
+  const kids=parseInt(document.getElementById('feeKids').value);
+  const bus=document.getElementById('feeBus').checked,meal=document.getElementById('feeMeal').checked;
+  let fee=base,rows=[];
+  rows.push('<div class="row"><span>Monthly tuition — '+name+'</span><b>Rs. '+base.toLocaleString()+'</b></div>');
+  if(kids>1){const disc=Math.round(base*0.10*(kids-1));fee=fee+base*(kids-1)-disc;rows.push('<div class="row"><span>'+(kids-1)+' more child(ren) at full fee</span><b>Rs. '+(base*(kids-1)).toLocaleString()+'</b></div>');rows.push('<div class="row"><span>Sibling discount (10%)</span><b>− Rs. '+disc.toLocaleString()+'</b></div>');}
+  else{fee=base;}
+  if(bus){fee+=3500*kids;rows.push('<div class="row"><span>School transport × '+kids+'</span><b>Rs. '+(3500*kids).toLocaleString()+'</b></div>');}
+  if(meal){fee+=2000*kids;rows.push('<div class="row"><span>Lunch plan × '+kids+'</span><b>Rs. '+(2000*kids).toLocaleString()+'</b></div>');}
+  document.getElementById('feeTotal').textContent='Rs. '+fee.toLocaleString()+' / month';
+  document.getElementById('feeClassName').textContent=name+(kids>1?' — '+kids+' children':'');
+  document.getElementById('feeBreakdown').innerHTML=rows.join('');
+}
+function checkRoute(v){
+  const out=document.getElementById('routeOut');
+  if(!v){out.style.display='none';return;}
+  const parts=v.split('|');
+  out.innerHTML='<b>'+parts[0]+'</b><br>'+parts[1]+'<br><span style="color:var(--mut)">'+(parts[2]||'')+'</span>';
+  out.style.display='block';
+}
+function submitAdm(e){e.preventDefault();const f=e.target;const msg='Hello Bright Future Academy, I would like to apply for admission. Parent: '+document.getElementById('admParent').value+', Class: '+document.getElementById('admClass').value+'.';window.open('https://wa.me/923053702871?text='+encodeURIComponent(msg),'_blank');document.getElementById('admOk').style.display='block';}
 function confirmForm(e,id){e.preventDefault();document.getElementById(id).style.display='block';e.target.reset();}
+ageFilter(7);
+calcFee();
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script></body></html>
+</script>
+</body>
+</html>
